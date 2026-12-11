@@ -1,0 +1,5 @@
+C:/Users/Abdullah Hassan/Desktop/Text Editor/build/CMakeFiles/TextEditor.dir
+C:/Users/Abdullah Hassan/Desktop/Text Editor/build/CMakeFiles/edit_cache.dir
+C:/Users/Abdullah Hassan/Desktop/Text Editor/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Abdullah Hassan/Desktop/Text Editor/build/CMakeFiles/TextEditor_autogen_timestamp_deps.dir
+C:/Users/Abdullah Hassan/Desktop/Text Editor/build/CMakeFiles/TextEditor_autogen.dir

@@ -1,0 +1,81 @@
+QMainWindow {
+    background-color: #F5F1E8;
+}
+
+QTextEdit {
+    background-color: #FFFDF8;
+    color: #2B2B2B;
+    border: 1px solid #C8B89F;
+    font-size: 14px;
+    padding: 8px;
+}
+
+QToolBar {
+    background-color: #E7E1D3;
+    border-bottom: 1px solid #B08968;
+    spacing: 6px;
+    padding: 6px;
+}
+
+QToolButton {
+    background: transparent;
+    padding: 6px;
+    font-size: 14px;
+}
+
+QToolButton:hover {
+    background-color: #DDB892;
+    border-radius: 4px;
+}
+
+QToolButton:checked {
+    background-color: #D2691E;
+    color: white;
+    border: 1px solid #A0522D;
+    border-radius: 4px;
+}
+
+QStatusBar {
+    background-color: #E7E1D3;
+    border-top: 1px solid #B08968;
+}
+
+QMenuBar {
+    background-color: #F5F1E8;
+    padding: 4px;
+}
+
+QMenuBar::item {
+    padding: 6px 10px;
+}
+
+QMenuBar::item:selected {
+    background-color: #DDB892;
+}
+
+QMenu {
+    background-color: #FFFDF8;
+    border: 1px solid #B08968;
+}
+
+QMenu::item:selected {
+    background-color: #DDB892;
+}
+QDockWidget {
+    background-color: #E7E1D3;
+}
+
+QDockWidget::title {
+    background-color: #DDB892;
+    padding: 6px;
+    font-weight: bold;
+}
+
+QTreeWidget {
+    background-color: #FFFDF8;
+    border: none;
+}
+
+QTreeWidget::item:selected {
+    background-color: #DDB892;
+}
