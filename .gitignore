@@ -1,0 +1,21 @@
+# Build folder
+build/
+
+# Qt Creator
+.qtcreator/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+
+# Qt user settings
+*.user
